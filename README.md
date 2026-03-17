@@ -2,7 +2,9 @@
 
 ## 1. Tổng quan dự án
 
-Ứng dụng quản lý phí chung cư (Apartment Fee Management) là một SPA React + TypeScript chạy trên Vite. Mục tiêu: hỗ trợ ban quản lý theo dõi thanh toán, dịch vụ kỹ thuật, cư dân, thông báo và báo cáo.
+là một hệ thống quản lý vận hành chung cư dựa trên nền
+tảng Web, giúp Ban quản lý kiểm soát dữ liệu tập trung và hỗ trợ cư dân
+tương tác thuận tiện, minh bạch và hiệu quả.
 
 ## 2. Tính năng chính
 
